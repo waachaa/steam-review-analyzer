@@ -1,0 +1,182 @@
+[
+ {
+  "window": {
+   "id": "week-20261109",
+   "kind": "spike",
+   "granularity": "week",
+   "start": 1794182400,
+   "end": 1794787200,
+   "down": 706,
+   "up": 363,
+   "z": 37.36,
+   "baseline_of": "",
+   "label": "2026-11-09 to 2026-11-15"
+  },
+  "n_sampled_negative": 141,
+  "n_baseline_negative": 83,
+  "share_spike": {
+   "monetization": 0.298,
+   "publisher_trust": 0.397,
+   "platform_requirements": 0.667,
+   "technical": 0.121,
+   "balance": 0.284,
+   "grind_progression": 0.376,
+   "game_design": 0.17,
+   "localization": 0.078,
+   "other": 0.234
+  },
+  "share_baseline": {
+   "monetization": 0.361,
+   "publisher_trust": 0.47,
+   "platform_requirements": 0.494,
+   "technical": 0.217,
+   "balance": 0.41,
+   "grind_progression": 0.53,
+   "game_design": 0.361,
+   "localization": 0.133,
+   "other": 0.157
+  },
+  "lift": {
+   "platform_requirements": 0.173,
+   "other": 0.077,
+   "localization": -0.055,
+   "monetization": -0.064,
+   "publisher_trust": -0.073,
+   "technical": -0.096,
+   "balance": -0.126,
+   "grind_progression": -0.154,
+   "game_design": -0.191
+  },
+  "who_spike": {
+   "veteran": 0.773,
+   "driveby": 0.05
+  },
+  "who_baseline": {
+   "veteran": 0.422,
+   "driveby": 0.169
+  },
+  "languages": {
+   "english": 74,
+   "tchinese": 24,
+   "schinese": 11,
+   "russian": 11,
+   "thai": 4,
+   "german": 4
+  },
+  "clusters": [
+   {
+    "size": 38,
+    "top_aspect": "platform_requirements",
+    "top_aspect_p": 0.708,
+    "languages": {
+     "english": 35,
+     "latam": 1,
+     "indonesian": 1,
+     "russian": 1
+    },
+    "examples": [
+     "We have to use the launcher that no one wants to bother with when downloading on steam and making me re-download the entire game? Seriously?",
+     "      WTH Kuro, install a launcher inside steam and remove my whole 100GB game, and then asking me to download whole file again inside ur own launcher ?? then why am i using steam ver Wuwa ?",
+     "Bad change. I've never had a game on steam just uninstall itself, and asking me to reinstall in a different to launcher. What? Why even give us the option to have it on steam if your just going to take it away?  **** off. They were just mad that the steam launcher ran better than their own."
+    ]
+   },
+   {
+    "size": 28,
+    "top_aspect": "platform_requirements",
+    "top_aspect_p": 0.703,
+    "languages": {
+     "tchinese": 20,
+     "schinese": 8
+    },
+    "examples": [
+     "更新直接把我遊戲檔案給砍了然後叫我重新下載一遍???這什麼神人操作，我現在要在steam完鳴潮他先給我開啟動器然後叫我用啟動器開的話那我幹嘛用steam玩?",
+     "3.8更新啟動器 有病 我steam下載就係唔撚想有啟動器 我屌你老味",
+     "換啟動器給負評，如果你不怕被盜帳號就來玩吧"
+    ]
+   },
+   {
+    "size": 6,
+    "top_aspect": "platform_requirements",
+    "top_aspect_p": 0.34,
+    "languages": {
+     "english": 4,
+     "russian": 1,
+     "german": 1
+    },
+    "examples": [
+     "Launcher...\r\n",
+     "L launcher",
+     "L launcher"
+    ]
+   }
+  ],
+  "summary": "706 negative reviews (2026-11-09 to 2026-11-15, z=37.36). Driven by platform_requirements (67% of complaints vs 49% before). Veterans (≥50 h): 77% (baseline 42%); drive-by (<2 h): 5% (baseline 17%)."
+ },
+ {
+  "window": {
+   "id": "week-20261116",
+   "kind": "spike",
+   "granularity": "week",
+   "start": 1794787200,
+   "end": 1795392000,
+   "down": 141,
+   "up": 249,
+   "z": 3.41,
+   "baseline_of": "",
+   "label": "2026-11-16 to 2026-11-22"
+  },
+  "n_sampled_negative": 121,
+  "n_baseline_negative": 83,
+  "share_spike": {
+   "monetization": 0.264,
+   "publisher_trust": 0.455,
+   "platform_requirements": 0.554,
+   "technical": 0.165,
+   "balance": 0.264,
+   "grind_progression": 0.421,
+   "game_design": 0.223,
+   "localization": 0.074,
+   "other": 0.281
+  },
+  "share_baseline": {
+   "monetization": 0.361,
+   "publisher_trust": 0.47,
+   "platform_requirements": 0.494,
+   "technical": 0.217,
+   "balance": 0.41,
+   "grind_progression": 0.53,
+   "game_design": 0.361,
+   "localization": 0.133,
+   "other": 0.157
+  },
+  "lift": {
+   "other": 0.124,
+   "platform_requirements": 0.06,
+   "publisher_trust": -0.015,
+   "technical": -0.052,
+   "localization": -0.058,
+   "monetization": -0.097,
+   "grind_progression": -0.109,
+   "game_design": -0.138,
+   "balance": -0.145
+  },
+  "who_spike": {
+   "veteran": 0.678,
+   "driveby": 0.033
+  },
+  "who_baseline": {
+   "veteran": 0.422,
+   "driveby": 0.169
+  },
+  "languages": {
+   "english": 64,
+   "russian": 15,
+   "tchinese": 5,
+   "japanese": 5,
+   "spanish": 5,
+   "brazilian": 5
+  },
+  "clusters": [],
+  "summary": "141 negative reviews (2026-11-16 to 2026-11-22, z=3.41). Driven by platform_requirements (55% of complaints vs 49% before). Veterans (≥50 h): 68% (baseline 42%); drive-by (<2 h): 3% (baseline 17%)."
+ }
+]

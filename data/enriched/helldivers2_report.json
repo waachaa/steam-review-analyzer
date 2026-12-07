@@ -1,0 +1,393 @@
+[
+ {
+  "window": {
+   "id": "month-20240501",
+   "kind": "spike",
+   "granularity": "month",
+   "start": 1714521600,
+   "end": 1717200000,
+   "down": 228757,
+   "up": 114571,
+   "z": 12.58,
+   "baseline_of": "",
+   "label": "2024-05-01 to 2024-05-31"
+  },
+  "n_sampled_negative": 101,
+  "n_baseline_negative": 67,
+  "share_spike": {
+   "monetization": 0.347,
+   "publisher_trust": 0.475,
+   "platform_requirements": 0.446,
+   "technical": 0.198,
+   "balance": 0.386,
+   "grind_progression": 0.505,
+   "game_design": 0.416,
+   "localization": 0.099,
+   "other": 0.248
+  },
+  "share_baseline": {
+   "monetization": 0.388,
+   "publisher_trust": 0.552,
+   "platform_requirements": 0.433,
+   "technical": 0.343,
+   "balance": 0.463,
+   "grind_progression": 0.552,
+   "game_design": 0.433,
+   "localization": 0.119,
+   "other": 0.194
+  },
+  "lift": {
+   "other": 0.053,
+   "platform_requirements": 0.013,
+   "game_design": -0.017,
+   "localization": -0.02,
+   "monetization": -0.042,
+   "grind_progression": -0.047,
+   "balance": -0.077,
+   "publisher_trust": -0.077,
+   "technical": -0.145
+  },
+  "who_spike": {
+   "veteran": 0.554,
+   "driveby": 0.02
+  },
+  "who_baseline": {
+   "veteran": 0.612,
+   "driveby": 0.06
+  },
+  "languages": {
+   "english": 73,
+   "schinese": 11,
+   "koreana": 5,
+   "russian": 3,
+   "german": 2,
+   "polish": 2
+  },
+  "clusters": [
+   {
+    "size": 51,
+    "top_aspect": "grind_progression",
+    "top_aspect_p": 0.647,
+    "languages": {
+     "english": 47,
+     "polish": 2,
+     "russian": 2
+    },
+    "examples": [
+     "While I would love to heap as much praise upon Helldivers 2 as I possibly can, I am afraid I can no longer do that.\n\nIt is with heavy heart that I must leave a negative review for a game that I have been enjoying an immense amount of time in. \n\nIt boils down to one factor... Sony. Sony is a terrible company who is doing underhanded things to try and force the issue of player accounts. Even now, in",
+     "This game is fun, dont get me wrong, but ONLY WHEN IT WORKS. I have had an insane amount of issues with people getting booted out of games for no reason, extreme lag for no reason on my end, the game just freezing my PC entirely to the point where i have to do a hard reboot, not to mention when the game just crashes as soon as you load into a mission. Do not waste your money on this game. They nee",
+     "I hesitate to put more hours into this game as I've read that the PSN account requirement has simply been postponed. Why put more hours into something resulting in me missing it more once I'm not able to play it again? Why put more hours into an online co-op game where I won't be able to liberate Super-Earth with other democracy-mongers from 177 countries?\n\nAlso to be clear, I do have a PSN accoun"
+    ]
+   },
+   {
+    "size": 11,
+    "top_aspect": "balance",
+    "top_aspect_p": 0.607,
+    "languages": {
+     "schinese": 9,
+     "tchinese": 2
+    },
+    "examples": [
+     "索尼这种操作真是缺德",
+     "除了垃圾运营，游戏也很无聊",
+     "索尼罪大滔天，搞到百姓怨聲載道"
+    ]
+   }
+  ],
+  "summary": "228,757 negative reviews (2024-05-01 to 2024-05-31, z=12.58). No single aspect stands out vs. the baseline. Veterans (≥50 h): 55% (baseline 61%); drive-by (<2 h): 2% (baseline 6%)."
+ },
+ {
+  "window": {
+   "id": "month-20250901",
+   "kind": "spike",
+   "granularity": "month",
+   "start": 1756684800,
+   "end": 1759276800,
+   "down": 5089,
+   "up": 8887,
+   "z": 10.9,
+   "baseline_of": "",
+   "label": "2025-09-01 to 2025-09-30"
+  },
+  "n_sampled_negative": 133,
+  "n_baseline_negative": 74,
+  "share_spike": {
+   "monetization": 0.286,
+   "publisher_trust": 0.556,
+   "platform_requirements": 0.459,
+   "technical": 0.218,
+   "balance": 0.519,
+   "grind_progression": 0.579,
+   "game_design": 0.466,
+   "localization": 0.06,
+   "other": 0.128
+  },
+  "share_baseline": {
+   "monetization": 0.284,
+   "publisher_trust": 0.5,
+   "platform_requirements": 0.419,
+   "technical": 0.257,
+   "balance": 0.351,
+   "grind_progression": 0.608,
+   "game_design": 0.419,
+   "localization": 0.068,
+   "other": 0.149
+  },
+  "lift": {
+   "balance": 0.167,
+   "publisher_trust": 0.056,
+   "game_design": 0.047,
+   "platform_requirements": 0.04,
+   "monetization": 0.002,
+   "localization": -0.007,
+   "other": -0.021,
+   "grind_progression": -0.029,
+   "technical": -0.039
+  },
+  "who_spike": {
+   "veteran": 0.842,
+   "driveby": 0.03
+  },
+  "who_baseline": {
+   "veteran": 0.77,
+   "driveby": 0.027
+  },
+  "languages": {
+   "english": 93,
+   "schinese": 20,
+   "koreana": 5,
+   "spanish": 5,
+   "russian": 4,
+   "german": 2
+  },
+  "clusters": [
+   {
+    "size": 83,
+    "top_aspect": "grind_progression",
+    "top_aspect_p": 0.694,
+    "languages": {
+     "english": 72,
+     "spanish": 4,
+     "russian": 2,
+     "ukrainian": 2
+    },
+    "examples": [
+     "Sadly after hundreds of hours of fun i do not enjoy the game anymore and i end up being more frustrated than anything. The problem is the state of the current game and the developers.\n\nJust to showcase some problems:\n-Performance was fine for a long time but now there is stuttering, at some point the game even freezes for a few seconds over and over again.\n-Weapons that were fun to use have now be",
+     "Writing this review after having the game hard lock my pc so bad that while the game was still technically running, all input devices were completely non responsive (no escape, alt f4, control alt delete, nothing).\n\nThe game is in such a sorry state at this point that there's not much reason to play. Crashing is just the start. A lot of times audio will just break, so certain sounds just stop play",
+     "While I love this game and wish only the best for it's future, I can't recommend it in its current technical state. Each update introduces mores and more bugs and worse performance, while some issues, like inconsistent DOT effects, missing enemy sounds, incorrect damage values depending on amount of players in the game, enemies phasing through terrain and many, MANY more remain not fixed for almos"
+    ]
+   },
+   {
+    "size": 16,
+    "top_aspect": "balance",
+    "top_aspect_p": 0.47,
+    "languages": {
+     "schinese": 15,
+     "koreana": 1
+    },
+    "examples": [
+     "屎一样的优化，完全掩盖了游戏性上的闪光",
+     "优化真的垃圾  傻逼箭头",
+     "优化实在是太差了，9700X+3080ti的配置，打机器人总是一卡一卡的，而且偶尔还会直接卡死，直接就是电脑画面不动，也没有任何反应"
+    ]
+   }
+  ],
+  "summary": "5,089 negative reviews (2025-09-01 to 2025-09-30, z=10.9). Driven by balance (52% of complaints vs 35% before), publisher_trust (56% of complaints vs 50% before). Veterans (≥50 h): 84% (baseline 77%); drive-by (<2 h): 3% (baseline 3%)."
+ },
+ {
+  "window": {
+   "id": "month-20261001",
+   "kind": "spike",
+   "granularity": "month",
+   "start": 1790812800,
+   "end": 1793491200,
+   "down": 6754,
+   "up": 3813,
+   "z": 7.5,
+   "baseline_of": "",
+   "label": "2026-10-01 to 2026-10-31"
+  },
+  "n_sampled_negative": 183,
+  "n_baseline_negative": 80,
+  "share_spike": {
+   "monetization": 0.23,
+   "publisher_trust": 0.568,
+   "platform_requirements": 0.448,
+   "technical": 0.169,
+   "balance": 0.421,
+   "grind_progression": 0.536,
+   "game_design": 0.383,
+   "localization": 0.066,
+   "other": 0.191
+  },
+  "share_baseline": {
+   "monetization": 0.388,
+   "publisher_trust": 0.562,
+   "platform_requirements": 0.438,
+   "technical": 0.3,
+   "balance": 0.462,
+   "grind_progression": 0.538,
+   "game_design": 0.412,
+   "localization": 0.112,
+   "other": 0.1
+  },
+  "lift": {
+   "other": 0.091,
+   "platform_requirements": 0.011,
+   "publisher_trust": 0.006,
+   "grind_progression": -0.002,
+   "game_design": -0.03,
+   "balance": -0.042,
+   "localization": -0.047,
+   "technical": -0.131,
+   "monetization": -0.158
+  },
+  "who_spike": {
+   "veteran": 0.885,
+   "driveby": 0.016
+  },
+  "who_baseline": {
+   "veteran": 0.787,
+   "driveby": 0.037
+  },
+  "languages": {
+   "english": 128,
+   "schinese": 26,
+   "russian": 6,
+   "tchinese": 4,
+   "spanish": 4,
+   "german": 3
+  },
+  "clusters": [
+   {
+    "size": 95,
+    "top_aspect": "publisher_trust",
+    "top_aspect_p": 0.671,
+    "languages": {
+     "english": 85,
+     "brazilian": 2,
+     "polish": 2,
+     "russian": 1
+    },
+    "examples": [
+     "Game is pretty fun but it has the potential to be so much better. I stopped playing for a while due to the repetitive nature of it and most of the new content added limited to warbonds. Returned and doubled my hours within a month because mods actually made the game enjoyable again. The more I research the history of Arrowhead's decisions with this game the less hope I have for its future, and the",
+     "Look, I love this game, I don't think I'll ever get bored of it. It really is, or was lightning in a bottle for me. BUT ARROWHEAD, HOW ARE YOU GENUINELY SUCH INCOMPETENT DEVS. Genuinely even wonder how you could make a game as good as this and then ♥♥♥♥ it up this bad. I only tried out mods a week before EAC was introduced, and bro, that was the most fun week in Helldivers ever. Constant new amazi",
+     "This game for a while, I considered to be one of the greatest hordeshooter games ever. It reminded me of playing L4D2 for the first time, but as time went on, the rose colored glasses faded, as AH has continued to nerf EVERYTHING, no fun allowed. Patches? guess what, they'll hide stat changes that will be controversial. Multiple issues have been noted by AH yet guess what? months if not years late"
+    ]
+   },
+   {
+    "size": 23,
+    "top_aspect": "platform_requirements",
+    "top_aspect_p": 0.608,
+    "languages": {
+     "schinese": 22,
+     "tchinese": 1
+    },
+    "examples": [
+     "谁买谁脑瘫，这更新就是往玩家脸上拉屎！\n\n小蓝熊？小蓝熊你妈！这破玩意儿一装，老子从稳60帧直接摔进40帧泥潭，卡得跟PPT似的，开一枪顿三下，瞄准手感烂成一坨稀屎，打虫子打机器人全靠玄学。Arrowhead你们是不是觉得玩家都是傻子？敢不敢站出来说一句\"反作弊不影响性能\"？说啊！老子把这句话塞你嘴里让你嚼一百遍！GameGuard再垃圾起码没把帧数活活掐死，你们倒好，反作弊有没有用不知道，先把正常玩家的流畅度给\"防\"没了，这叫什么？这叫花钱买罪受！\n\n社区崩溃反馈已经堆成山了，Steam Deck直接变砖，你们是打算装死到游戏凉透是吧？EAC要上就上，但拿一坨没优化完的狗屎糊弄付费玩家，把老子们当免费测试小白鼠，这操作恶心到极点。帧数问题不修好，这游戏就是一坨包装精美的电子垃圾，一分钱都不值，谁买谁是大冤种，老子见一个劝退一个，差评拉满，滚！\n\nEnglish Version:\n\nBuy",
+     "谁买谁脑瘫，这更新就是往玩家脸上拉屎！\r\n\r\n小蓝熊？小蓝熊你妈！这破玩意儿一装，老子从稳60帧直接摔进40帧泥潭，卡得跟PPT似的，开一枪顿三下，瞄准手感烂成一坨稀屎，打虫子打机器人全靠玄学。Arrowhead你们是不是觉得玩家都是傻子？敢不敢站出来说一句\"反作弊不影响性能\"？说啊！老子把这句话塞你嘴里让你嚼一百遍！GameGuard再垃圾起码没把帧数活活掐死，你们倒好，反作弊有没有用不知道，先把正常玩家的流畅度给\"防\"没了，这叫什么？这叫花钱买罪受！\r\n\r\n社区崩溃反馈已经堆成山了，Steam Deck直接变砖，你们是打算装死到游戏凉透是吧？EAC要上就上，但拿一坨没优化完的狗屎糊弄付费玩家，把老子们当免费测试小白鼠，这操作恶心到极点。帧数问题不修好，这游戏就是一坨包装精美的电子垃圾，一分钱都不值，谁买谁是大冤种，老子见一个劝退一个，差评拉满，滚！\r\n\r\nEnglish Version",
+     "帧率突然变低不少，小蓝熊导致朋友进不去游戏，箭头我********。"
+    ]
+   }
+  ],
+  "summary": "6,754 negative reviews (2026-10-01 to 2026-10-31, z=7.5). No single aspect stands out vs. the baseline. Veterans (≥50 h): 88% (baseline 79%); drive-by (<2 h): 2% (baseline 4%)."
+ },
+ {
+  "window": {
+   "id": "month-20261101",
+   "kind": "spike",
+   "granularity": "month",
+   "start": 1793491200,
+   "end": 1796083200,
+   "down": 6496,
+   "up": 3914,
+   "z": 7.16,
+   "baseline_of": "",
+   "label": "2026-11-01 to 2026-11-30"
+  },
+  "n_sampled_negative": 257,
+  "n_baseline_negative": 78,
+  "share_spike": {
+   "monetization": 0.288,
+   "publisher_trust": 0.518,
+   "platform_requirements": 0.428,
+   "technical": 0.257,
+   "balance": 0.409,
+   "grind_progression": 0.467,
+   "game_design": 0.42,
+   "localization": 0.078,
+   "other": 0.206
+  },
+  "share_baseline": {
+   "monetization": 0.308,
+   "publisher_trust": 0.551,
+   "platform_requirements": 0.385,
+   "technical": 0.256,
+   "balance": 0.397,
+   "grind_progression": 0.474,
+   "game_design": 0.372,
+   "localization": 0.103,
+   "other": 0.244
+  },
+  "lift": {
+   "game_design": 0.048,
+   "platform_requirements": 0.043,
+   "balance": 0.011,
+   "technical": 0.0,
+   "grind_progression": -0.007,
+   "monetization": -0.02,
+   "localization": -0.025,
+   "publisher_trust": -0.034,
+   "other": -0.037
+  },
+  "who_spike": {
+   "veteran": 0.891,
+   "driveby": 0.016
+  },
+  "who_baseline": {
+   "veteran": 0.769,
+   "driveby": 0.038
+  },
+  "languages": {
+   "english": 154,
+   "schinese": 62,
+   "russian": 9,
+   "koreana": 7,
+   "german": 6,
+   "tchinese": 5
+  },
+  "clusters": [
+   {
+    "size": 86,
+    "top_aspect": "publisher_trust",
+    "top_aspect_p": 0.735,
+    "languages": {
+     "english": 80,
+     "german": 2,
+     "tchinese": 1,
+     "polish": 1
+    },
+    "examples": [
+     "I've played since launch and this is my first time leaving a review\n\nModders' fix long term bugs in the game, Devs disable mods and leave the bugs in the game...\nwhatever on the mods, I wasn't modding this game anyway, but just fix your game arrowhead please..\n\nthis game hasn't been stable and bug free since launch, was hopeful after the dev update that stated that they would focus more on bug fix",
+     "been here since launch, even bought the game twice from ps5. \n\nI absolutely cannot reccomend this game anymore due to the developers overall poor anit cheat implementation, removing the mods that fixed shortcomings in the game that the community has requested for months.\n\ncould have done a modded lobby system in the game, uniting all consoles and pc like helldivers was always meant to- instead the",
+     "This used to be one of my favorite games, but its obvious that Arrowhead has decided to do everything in their power to screw with their community. From installing a known buggy anti-cheat that doesn't even punish cheaters, but instead punishes vanilla players and mod makers, making a roadmap that showcased when features would be added, and then lying directly to the community saying \"Oh yeah, you"
+    ]
+   },
+   {
+    "size": 51,
+    "top_aspect": "grind_progression",
+    "top_aspect_p": 0.598,
+    "languages": {
+     "schinese": 49,
+     "tchinese": 2
+    },
+    "examples": [
+     "我操你妈傻逼箭头，自己没本事还他妈不让用mod修bug，我就问了我他妈打个UImod怎么了，你自己局内ui做的跟屎一样，准星换色都他妈两年了还没有，也看不到队友带的强化，我说白了，如果不是这些mod我可能完全不会玩这么久，整个游戏充斥着制作商的恶意，多晒晒太阳把自己体内的尸气去去吧，而不是把自己的无能发泄到mod上，mod社区的创造力是你们的数倍，一堆连自己游戏游戏都没玩过的神人搁那指手画脚，先不开挂把N4过了吧，完全不推荐新人入手，我玩了这么久已经见证了无数次制作商因为自己的傲慢一次次让玩家失望，好不容易现在mod大爆发，有人能帮箭头修窟窿了，结果你把人家给ban了，大家都对你有希望，偏偏你最不争气，如果我的那些mod真的不能用了，我就真的要退坑了，新人不要入手，不要入手，这个制作商就是一个傻逼",
+     "更新后各种问题，各式各样的进不去游戏的提示。垃圾游戏，导致之前的mod全部失效。",
+     "开发商和玩家对着干，优化越来越差，垃圾."
+    ]
+   }
+  ],
+  "summary": "6,496 negative reviews (2026-11-01 to 2026-11-30, z=7.16). No single aspect stands out vs. the baseline. Veterans (≥50 h): 89% (baseline 77%); drive-by (<2 h): 2% (baseline 4%)."
+ }
+]

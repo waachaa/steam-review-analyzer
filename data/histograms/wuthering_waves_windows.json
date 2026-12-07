@@ -1,0 +1,46 @@
+[
+  {
+    "id": "week-20261109",
+    "kind": "spike",
+    "granularity": "week",
+    "start": 1794182400,
+    "end": 1794787200,
+    "down": 706,
+    "up": 363,
+    "z": 37.36,
+    "baseline_of": ""
+  },
+  {
+    "id": "week-20261116",
+    "kind": "spike",
+    "granularity": "week",
+    "start": 1794787200,
+    "end": 1795392000,
+    "down": 141,
+    "up": 249,
+    "z": 3.41,
+    "baseline_of": ""
+  },
+  {
+    "id": "base-week-20261109",
+    "kind": "baseline",
+    "granularity": "week",
+    "start": 1792972800,
+    "end": 1794182400,
+    "down": 0,
+    "up": 0,
+    "z": 0.0,
+    "baseline_of": "week-20261109"
+  },
+  {
+    "id": "base-week-20261116",
+    "kind": "baseline",
+    "granularity": "week",
+    "start": 1792972800,
+    "end": 1794182400,
+    "down": 0,
+    "up": 0,
+    "z": 0.0,
+    "baseline_of": "week-20261116"
+  }
+]

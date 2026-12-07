@@ -1,0 +1,270 @@
+[
+ {
+  "window": {
+   "id": "month-20230301",
+   "kind": "spike",
+   "granularity": "month",
+   "start": 1677628800,
+   "end": 1680307200,
+   "down": 323,
+   "up": 84,
+   "z": 24.2,
+   "baseline_of": "",
+   "label": "2023-03-01 to 2023-03-31"
+  },
+  "n_sampled_negative": 94,
+  "n_baseline_negative": 70,
+  "share_spike": {
+   "monetization": 0.372,
+   "publisher_trust": 0.479,
+   "platform_requirements": 0.319,
+   "technical": 0.202,
+   "balance": 0.372,
+   "grind_progression": 0.245,
+   "game_design": 0.351,
+   "localization": 0.085,
+   "other": 0.213
+  },
+  "share_baseline": {
+   "monetization": 0.371,
+   "publisher_trust": 0.414,
+   "platform_requirements": 0.443,
+   "technical": 0.229,
+   "balance": 0.357,
+   "grind_progression": 0.357,
+   "game_design": 0.243,
+   "localization": 0.086,
+   "other": 0.257
+  },
+  "lift": {
+   "game_design": 0.108,
+   "publisher_trust": 0.064,
+   "balance": 0.015,
+   "monetization": 0.001,
+   "localization": -0.001,
+   "technical": -0.026,
+   "other": -0.044,
+   "grind_progression": -0.112,
+   "platform_requirements": -0.124
+  },
+  "who_spike": {
+   "veteran": 0.245,
+   "driveby": 0.5
+  },
+  "who_baseline": {
+   "veteran": 0.386,
+   "driveby": 0.286
+  },
+  "languages": {
+   "english": 85,
+   "spanish": 3,
+   "german": 2,
+   "latam": 1,
+   "schinese": 1,
+   "portuguese": 1
+  },
+  "clusters": [],
+  "summary": "323 negative reviews (2023-03-01 to 2023-03-31, z=24.2). Driven by game_design (35% of complaints vs 24% before), publisher_trust (48% of complaints vs 41% before). Veterans (≥50 h): 24% (baseline 39%); drive-by (<2 h): 50% (baseline 29%)."
+ },
+ {
+  "window": {
+   "id": "month-20231101",
+   "kind": "spike",
+   "granularity": "month",
+   "start": 1698796800,
+   "end": 1701388800,
+   "down": 835,
+   "up": 126,
+   "z": 33.81,
+   "baseline_of": "",
+   "label": "2023-11-01 to 2023-11-30"
+  },
+  "n_sampled_negative": 122,
+  "n_baseline_negative": 86,
+  "share_spike": {
+   "monetization": 0.344,
+   "publisher_trust": 0.5,
+   "platform_requirements": 0.352,
+   "technical": 0.246,
+   "balance": 0.418,
+   "grind_progression": 0.344,
+   "game_design": 0.336,
+   "localization": 0.074,
+   "other": 0.238
+  },
+  "share_baseline": {
+   "monetization": 0.384,
+   "publisher_trust": 0.488,
+   "platform_requirements": 0.465,
+   "technical": 0.233,
+   "balance": 0.36,
+   "grind_progression": 0.349,
+   "game_design": 0.233,
+   "localization": 0.093,
+   "other": 0.198
+  },
+  "lift": {
+   "game_design": 0.104,
+   "balance": 0.058,
+   "other": 0.04,
+   "technical": 0.013,
+   "publisher_trust": 0.012,
+   "grind_progression": -0.005,
+   "localization": -0.019,
+   "monetization": -0.039,
+   "platform_requirements": -0.113
+  },
+  "who_spike": {
+   "veteran": 0.68,
+   "driveby": 0.131
+  },
+  "who_baseline": {
+   "veteran": 0.477,
+   "driveby": 0.221
+  },
+  "languages": {
+   "english": 115,
+   "spanish": 1,
+   "danish": 1,
+   "polish": 1,
+   "german": 1,
+   "tchinese": 1
+  },
+  "clusters": [],
+  "summary": "835 negative reviews (2023-11-01 to 2023-11-30, z=33.81). Driven by game_design (34% of complaints vs 23% before), balance (42% of complaints vs 36% before). Veterans (≥50 h): 68% (baseline 48%); drive-by (<2 h): 13% (baseline 22%)."
+ },
+ {
+  "window": {
+   "id": "month-20260601",
+   "kind": "spike",
+   "granularity": "month",
+   "start": 1780272000,
+   "end": 1782864000,
+   "down": 336,
+   "up": 61,
+   "z": 12.32,
+   "baseline_of": "",
+   "label": "2026-06-01 to 2026-06-30"
+  },
+  "n_sampled_negative": 108,
+  "n_baseline_negative": 94,
+  "share_spike": {
+   "monetization": 0.333,
+   "publisher_trust": 0.519,
+   "platform_requirements": 0.306,
+   "technical": 0.185,
+   "balance": 0.389,
+   "grind_progression": 0.407,
+   "game_design": 0.38,
+   "localization": 0.102,
+   "other": 0.269
+  },
+  "share_baseline": {
+   "monetization": 0.426,
+   "publisher_trust": 0.5,
+   "platform_requirements": 0.383,
+   "technical": 0.202,
+   "balance": 0.426,
+   "grind_progression": 0.415,
+   "game_design": 0.447,
+   "localization": 0.096,
+   "other": 0.202
+  },
+  "lift": {
+   "other": 0.066,
+   "publisher_trust": 0.019,
+   "localization": 0.006,
+   "grind_progression": -0.007,
+   "technical": -0.017,
+   "balance": -0.037,
+   "game_design": -0.067,
+   "platform_requirements": -0.077,
+   "monetization": -0.092
+  },
+  "who_spike": {
+   "veteran": 0.676,
+   "driveby": 0.148
+  },
+  "who_baseline": {
+   "veteran": 0.606,
+   "driveby": 0.128
+  },
+  "languages": {
+   "english": 96,
+   "spanish": 4,
+   "schinese": 2,
+   "brazilian": 2,
+   "dutch": 1,
+   "german": 1
+  },
+  "clusters": [],
+  "summary": "336 negative reviews (2026-06-01 to 2026-06-30, z=12.32). No single aspect stands out vs. the baseline. Veterans (≥50 h): 68% (baseline 61%); drive-by (<2 h): 15% (baseline 13%)."
+ },
+ {
+  "window": {
+   "id": "month-20261001",
+   "kind": "spike",
+   "granularity": "month",
+   "start": 1790812800,
+   "end": 1793491200,
+   "down": 302,
+   "up": 341,
+   "z": 8.1,
+   "baseline_of": "",
+   "label": "2026-10-01 to 2026-10-31"
+  },
+  "n_sampled_negative": 138,
+  "n_baseline_negative": 123,
+  "share_spike": {
+   "monetization": 0.348,
+   "publisher_trust": 0.536,
+   "platform_requirements": 0.399,
+   "technical": 0.123,
+   "balance": 0.312,
+   "grind_progression": 0.464,
+   "game_design": 0.239,
+   "localization": 0.058,
+   "other": 0.232
+  },
+  "share_baseline": {
+   "monetization": 0.463,
+   "publisher_trust": 0.545,
+   "platform_requirements": 0.447,
+   "technical": 0.203,
+   "balance": 0.366,
+   "grind_progression": 0.325,
+   "game_design": 0.276,
+   "localization": 0.065,
+   "other": 0.179
+  },
+  "lift": {
+   "grind_progression": 0.139,
+   "other": 0.053,
+   "localization": -0.007,
+   "publisher_trust": -0.008,
+   "game_design": -0.037,
+   "platform_requirements": -0.049,
+   "balance": -0.054,
+   "technical": -0.08,
+   "monetization": -0.116
+  },
+  "who_spike": {
+   "veteran": 0.536,
+   "driveby": 0.13
+  },
+  "who_baseline": {
+   "veteran": 0.537,
+   "driveby": 0.171
+  },
+  "languages": {
+   "english": 118,
+   "polish": 5,
+   "dutch": 3,
+   "german": 2,
+   "schinese": 2,
+   "turkish": 1
+  },
+  "clusters": [],
+  "summary": "302 negative reviews (2026-10-01 to 2026-10-31, z=8.1). Driven by grind_progression (46% of complaints vs 33% before). Veterans (≥50 h): 54% (baseline 54%); drive-by (<2 h): 13% (baseline 17%)."
+ }
+]

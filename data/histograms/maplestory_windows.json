@@ -1,0 +1,90 @@
+[
+  {
+    "id": "month-20230301",
+    "kind": "spike",
+    "granularity": "month",
+    "start": 1677628800,
+    "end": 1680307200,
+    "down": 323,
+    "up": 84,
+    "z": 24.2,
+    "baseline_of": ""
+  },
+  {
+    "id": "month-20231101",
+    "kind": "spike",
+    "granularity": "month",
+    "start": 1698796800,
+    "end": 1701388800,
+    "down": 835,
+    "up": 126,
+    "z": 33.81,
+    "baseline_of": ""
+  },
+  {
+    "id": "month-20260601",
+    "kind": "spike",
+    "granularity": "month",
+    "start": 1780272000,
+    "end": 1782864000,
+    "down": 336,
+    "up": 61,
+    "z": 12.32,
+    "baseline_of": ""
+  },
+  {
+    "id": "month-20261001",
+    "kind": "spike",
+    "granularity": "month",
+    "start": 1790812800,
+    "end": 1793491200,
+    "down": 302,
+    "up": 341,
+    "z": 8.1,
+    "baseline_of": ""
+  },
+  {
+    "id": "base-month-20230301",
+    "kind": "baseline",
+    "granularity": "month",
+    "start": 1672272000,
+    "end": 1677628800,
+    "down": 0,
+    "up": 0,
+    "z": 0.0,
+    "baseline_of": "month-20230301"
+  },
+  {
+    "id": "base-month-20231101",
+    "kind": "baseline",
+    "granularity": "month",
+    "start": 1693612800,
+    "end": 1698796800,
+    "down": 0,
+    "up": 0,
+    "z": 0.0,
+    "baseline_of": "month-20231101"
+  },
+  {
+    "id": "base-month-20260601",
+    "kind": "baseline",
+    "granularity": "month",
+    "start": 1775088000,
+    "end": 1780272000,
+    "down": 0,
+    "up": 0,
+    "z": 0.0,
+    "baseline_of": "month-20260601"
+  },
+  {
+    "id": "base-month-20261001",
+    "kind": "baseline",
+    "granularity": "month",
+    "start": 1785456000,
+    "end": 1790812800,
+    "down": 0,
+    "up": 0,
+    "z": 0.0,
+    "baseline_of": "month-20261001"
+  }
+]

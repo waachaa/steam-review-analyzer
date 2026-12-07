@@ -1,0 +1,13 @@
+# Install PyTorch FIRST with CUDA 12.8 (needed for RTX 50-series):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+transformers>=4.44,<5.25   # 5.25+ hard-requires `kernels`, whose DLL Smart App Control blocks
+sentencepiece
+protobuf
+scikit-learn>=1.3
+pandas==3.1.1   # 3.1.2 wheel is blocked by Windows Smart App Control on the dev machine
+pyarrow
+numpy
+requests
+tqdm
+gradio>=4.40
+plotly
